@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you find this software useful and use it in scientific work, please cite it as below."
+authors:
+  - family-names: "Darré-Pavlowsky"
+    given-names: "Sasha Mary"
+    affiliation: "Yale University, École Polytechnique"
+title: "Twisted Bilayer Graphene Simulator"
+version: 0.0.2
+date-released: 2026-08-02
