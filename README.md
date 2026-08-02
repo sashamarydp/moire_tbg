@@ -4,5 +4,5 @@ A Python package for modeling and visualizing electronic properties of monolayer
 
 ## Installation
 ```bash
-pip install moire_tbg
+pip install moire-graphene
 
