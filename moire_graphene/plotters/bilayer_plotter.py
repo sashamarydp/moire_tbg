@@ -201,7 +201,7 @@ def plot_dos(bilayer, KDens: int = 60, energy_window: float = 200, n_bins: int =
                 elif method.lower() == 'lorentzian':
                     dos += (broadening / np.pi) / ((Egrid - e)**2 + broadening**2) * w_k
 
-        plt.plot(Egrid, dos, lw=2.0, color='purple', label=f'{method.capitalize()} ($\eta$={broadening} meV)')
+        plt.plot(Egrid, dos, lw=2.0, color='purple', label=rf"{method.capitalize()} ($\eta$={broadening} meV)")
         plt.ylabel('DOS (arb. units)', fontsize=14)
         plt.legend()
 

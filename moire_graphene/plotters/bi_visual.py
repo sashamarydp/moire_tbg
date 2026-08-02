@@ -135,8 +135,8 @@ def plot_full_dispersion(bilayer, band_index=0, Nk=60, energy_window=None):
     if energy_window:
         ax.set_zlim(energy_window)
         
-    ax.set_xlabel('$k_x$ ($\AA^{-1}$)', fontsize=11)
-    ax.set_ylabel('$k_y$ ($\AA^{-1}$)', fontsize=11)
+    ax.set_xlabel(r'$k_x$ ($\AA^{-1}$)', fontsize=11)
+    ax.set_ylabel(r'$k_y$ ($\AA^{-1}$)', fontsize=11)
     ax.set_zlabel('Energy (meV)', fontsize=11)
     ax.set_title(f'Full Moiré Dispersion (Band Offset {band_index}, θ = {bilayer.theta_deg:.2f}°)', fontsize=13)
     fig.colorbar(surf, shrink=0.5, aspect=10, label='Energy (meV)')

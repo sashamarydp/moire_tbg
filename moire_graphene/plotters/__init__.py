@@ -1,4 +1,3 @@
-from new_structure.moire_graphene.plotters.bi_visual import plot_full_dispersion
 
 from .mono import (
     plot_electronic_dispersion,
